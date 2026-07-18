@@ -163,41 +163,55 @@ export function Navbar() {
                 </Button>
               }
             />
-            <SheetContent side="right" className="bg-background border-border text-foreground w-[280px]">
-              <SheetHeader className="text-left mb-8">
-                <SheetTitle className="text-foreground flex items-center gap-2">
-                  <div className="w-7 h-7 rounded bg-gradient-green p-[1px] flex items-center justify-center">
-                    <div className="w-full h-full bg-card rounded-[3px] flex items-center justify-center">
-                      <span className="text-xs font-bold text-foreground">HK</span>
+            <SheetContent side="right" className="bg-white/95 dark:bg-[#0E1A15]/95 backdrop-blur-xl border-l border-border dark:border-emerald-500/20 text-foreground w-[300px] flex flex-col justify-between p-6">
+              <div>
+                <SheetHeader className="text-left mb-10">
+                  <SheetTitle className="text-foreground flex items-center gap-2">
+                    <div className="w-8 h-8 rounded-lg bg-gradient-green p-[1px] flex items-center justify-center">
+                      <div className="w-full h-full bg-card rounded-[7px] flex items-center justify-center">
+                        <span className="text-xs font-bold text-gradient-green">HK</span>
+                      </div>
                     </div>
-                  </div>
-                  Harmin
-                </SheetTitle>
-              </SheetHeader>
-              <div className="flex flex-col gap-4">
-                {navLinks.map((link) => {
-                  const isActive = pathname === link.href;
-                  return (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      onClick={() => setIsMobileOpen(false)}
-                      className={cn(
-                        "text-lg font-medium py-2 border-b border-border transition-colors",
-                        isActive ? "text-primary font-semibold" : "text-muted-foreground hover:text-foreground"
-                      )}
-                    >
-                      {link.label}
-                    </Link>
-                  );
-                })}
+                    <span className="font-bold tracking-tight text-lg">
+                      Harmin<span className="text-primary">.</span>
+                    </span>
+                  </SheetTitle>
+                </SheetHeader>
+                
+                <nav className="flex flex-col gap-2.5">
+                  {navLinks.map((link) => {
+                    const isActive = pathname === link.href;
+                    return (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        onClick={() => setIsMobileOpen(false)}
+                        className={cn(
+                          "text-sm font-semibold py-3 px-4 rounded-xl border transition-all duration-200 flex items-center justify-between group",
+                          isActive
+                            ? "bg-gradient-green/10 border-primary/20 text-primary font-bold shadow-green-glow/5"
+                            : "bg-transparent border-transparent text-muted-foreground hover:text-foreground hover:bg-secondary/40 hover:border-border/30"
+                        )}
+                      >
+                        <span>{link.label}</span>
+                        <ArrowUpRight className={cn(
+                          "w-4 h-4 opacity-0 -translate-x-1 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0 group-hover:translate-y-0",
+                          isActive && "opacity-100 translate-x-0 translate-y-0 text-primary"
+                        )} />
+                      </Link>
+                    );
+                  })}
+                </nav>
+              </div>
+
+              <div className="pt-6 border-t border-border/50">
                 <a
                   href="/resume.pdf"
                   download="Harmin_Kalathiya_Resume.pdf"
                   onClick={() => setIsMobileOpen(false)}
-                  className="mt-4"
+                  className="block w-full"
                 >
-                  <Button className="w-full bg-gradient-green text-white hover:opacity-90 shadow-green-glow">
+                  <Button className="w-full bg-gradient-green text-white hover:opacity-90 shadow-green-glow py-5 rounded-xl font-bold tracking-wide">
                     Download Resume
                     <ArrowUpRight className="w-4 h-4 ml-1.5" />
                   </Button>
