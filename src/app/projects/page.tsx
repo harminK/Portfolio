@@ -33,7 +33,7 @@ function ProjectImage({ src, alt, category }: { src: string; alt: string; catego
     <div className="w-full h-44 rounded-xl bg-secondary border border-border mb-6 flex flex-col items-center justify-center relative overflow-hidden transition-colors">
       {!error && src ? (
         <img
-          src={src}
+          src={src.startsWith("/") ? src : `/${src}`}
           alt={alt}
           onError={() => setError(true)}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
