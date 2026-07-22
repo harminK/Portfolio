@@ -7,51 +7,51 @@ export const skills: Skill[] = [
     category: "Frontend",
     percentage: 92,
     yearsOfExp: 3,
-    iconName: "FaReact"
+    iconName: "FaReact",
   },
   {
     name: "Next.js",
     category: "Frontend",
     percentage: 90,
-    yearsOfExp: 2,
-    iconName: "SiNextdotjs"
+    yearsOfExp: 1,
+    iconName: "SiNextdotjs",
   },
   {
     name: "Redux",
     category: "Frontend",
     percentage: 85,
     yearsOfExp: 2,
-    iconName: "SiRedux"
+    iconName: "SiRedux",
   },
   {
     name: "Tailwind CSS",
     category: "Frontend",
     percentage: 95,
     yearsOfExp: 3,
-    iconName: "SiTailwindcss"
+    iconName: "SiTailwindcss",
   },
   {
     name: "HTML5",
     category: "Frontend",
     percentage: 96,
-    yearsOfExp: 4,
-    iconName: "FaHtml5"
+    yearsOfExp: 3,
+    iconName: "FaHtml5",
   },
-  
+
   // Backend
   {
     name: "Node.js",
     category: "Backend",
     percentage: 88,
-    yearsOfExp: 2.5,
-    iconName: "FaNodeJs"
+    yearsOfExp: 3,
+    iconName: "FaNodeJs",
   },
   {
     name: "Express.js",
     category: "Backend",
     percentage: 90,
-    yearsOfExp: 2.5,
-    iconName: "SiExpress"
+    yearsOfExp: 3,
+    iconName: "SiExpress",
   },
   {
     name: "Prisma ORM",
@@ -59,52 +59,52 @@ export const skills: Skill[] = [
     percentage: 80,
     yearsOfExp: 1.5,
     iconName: "SiPrisma",
-    learning: true
+    learning: true,
   },
   {
     name: "REST API Design",
     category: "Backend",
     percentage: 92,
     yearsOfExp: 3,
-    iconName: "SiPostman"
+    iconName: "SiPostman",
   },
   {
     name: "WebSocket (Socket.io)",
     category: "Backend",
     percentage: 85,
     yearsOfExp: 2,
-    iconName: "SiSocketdotio"
+    iconName: "SiSocketdotio",
   },
   {
     name: "Redis & Upstash Redis",
     category: "Backend",
-    percentage: 82,
+    percentage: 70,
     yearsOfExp: 1,
     iconName: "SiRedis",
-    learning: true
+    learning: true,
   },
-  
+
   // Database
   {
     name: "MongoDB",
     category: "Database",
     percentage: 88,
     yearsOfExp: 2.5,
-    iconName: "SiMongodb"
+    iconName: "SiMongodb",
   },
   {
     name: "PostgreSQL",
     category: "Database",
     percentage: 80,
     yearsOfExp: 1.5,
-    iconName: "BiLogoPostgresql"
+    iconName: "BiLogoPostgresql",
   },
   {
     name: "MySQL",
     category: "Database",
     percentage: 82,
     yearsOfExp: 2,
-    iconName: "SiMysql"
+    iconName: "SiMysql",
   },
 
   // Tools
@@ -112,14 +112,14 @@ export const skills: Skill[] = [
     name: "Git & GitHub",
     category: "Tools",
     percentage: 92,
-    yearsOfExp: 3.5,
-    iconName: "FaGithub"
+    yearsOfExp: 3,
+    iconName: "FaGithub",
   },
   {
     name: "Postman",
     category: "Tools",
     percentage: 90,
     yearsOfExp: 3,
-    iconName: "SiPostman"
-  }
+    iconName: "SiPostman",
+  },
 ];

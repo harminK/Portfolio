@@ -7,10 +7,21 @@ import { FaGithub } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { projects } from "@/data/projects";
 import { FadeInWhenVisible } from "@/components/motion/FadeInWhenVisible";
-import { StaggerContainer, StaggerItem } from "@/components/motion/StaggerContainer";
+import {
+  StaggerContainer,
+  StaggerItem,
+} from "@/components/motion/StaggerContainer";
 import { TiltCard } from "@/components/motion/TiltCard";
 
-function ProjectImage({ src, alt, category }: { src: string; alt: string; category: string }) {
+function ProjectImage({
+  src,
+  alt,
+  category,
+}: {
+  src: string;
+  alt: string;
+  category: string;
+}) {
   const [error, setError] = React.useState(false);
 
   return (
@@ -43,11 +54,12 @@ export function FeaturedProjects() {
       <div className="absolute top-1/2 right-10 w-[450px] h-[450px] bg-teal-500/[0.02] dark:bg-teal-500/5 blur-[125px] rounded-full pointer-events-none" />
 
       <div className="container mx-auto px-6 max-w-6xl">
-
         {/* Header */}
         <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-16">
           <FadeInWhenVisible className="flex flex-col gap-3">
-            <span className="text-xs font-bold font-mono text-gradient-green uppercase tracking-widest">// 04 FEATURED WORKS</span>
+            <span className="text-xs font-bold font-mono text-gradient-green uppercase tracking-widest">
+              // 04 FEATURED WORKS
+            </span>
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground font-heading">
               Selected Projects Showcase
             </h2>
@@ -68,12 +80,17 @@ export function FeaturedProjects() {
             <StaggerItem key={project.id} className="h-full">
               <TiltCard className="h-full">
                 <div className="group h-full flex flex-col justify-between p-6 rounded-2xl bg-card border border-border border-green-glow shadow-sm transition-all duration-300">
-
                   <div>
                     {/* Visual Card Top Frame */}
-                    <ProjectImage src={project.image} alt={project.title} category={project.category} />
+                    <ProjectImage
+                      src={project.image}
+                      alt={project.title}
+                      category={project.category}
+                    />
 
-                    <span className="text-[10px] font-mono tracking-widest text-primary uppercase">// {project.category}</span>
+                    <span className="text-[10px] font-mono tracking-widest text-primary uppercase">
+                      // {project.category}
+                    </span>
                     <h3 className="text-xl font-bold text-foreground font-heading mt-1.5 mb-3 group-hover:text-primary transition-colors">
                       {project.title}
                     </h3>
@@ -131,13 +148,11 @@ export function FeaturedProjects() {
                       )}
                     </div>
                   </div>
-
                 </div>
               </TiltCard>
             </StaggerItem>
           ))}
         </StaggerContainer>
-
       </div>
     </section>
   );
